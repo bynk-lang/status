@@ -4,7 +4,11 @@ version = 1
 
 [environments.default.workers.status-monitor]
 deployed = true
+consumes = []
 
 [environments.default.workers.status-monitor.contracts]
 
 [environments.default.workers.status-monitor.expects]
+
+[environments.default.agent_jurisdictions.status-monitor]
+Monitor = "none"
