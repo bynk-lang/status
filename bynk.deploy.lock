@@ -10,5 +10,7 @@ consumes = []
 
 [environments.default.workers.status-monitor.expects]
 
+[environments.default.event_routes.status-monitor]
+
 [environments.default.agent_jurisdictions.status-monitor]
 Monitor = "none"
