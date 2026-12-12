@@ -5,7 +5,7 @@ version = 1
 [environments.default.workers.status-monitor]
 deployed = true
 consumes = []
-build = "f344b11af93f51dd"
+build = "56a581f1de11576f"
 
 [environments.default.workers.status-monitor.contracts]
 
