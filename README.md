@@ -39,7 +39,7 @@ src/status/monitor.bynk  context status.monitor: the Probe capability, the Monit
 tests/status/*.bynk      one suite per unit
 ```
 
-- **A cron run every five minutes** (`service checks from cron`) probes every target concurrently (`parTraverse`), and records each result in that target's `Monitor`. A target being down is a result to record, never a failed run.
+- **A cron run every five minutes** (`service checks from cron`) probes every target concurrently (`parForEach`), and records each result in that target's `Monitor`. A target being down is a result to record, never a failed run.
 - **`Probe`** is a one-operation capability provided over `Fetch` and `Clock`. It times the request, and treats a network error or a timeout as down with status `0`. It's the only network seam, so tests stub it.
 - **`Monitor(name)`** is one agent instance per target, holding `checks: Log[Check] @retain(7.days)`.
 
