@@ -73,7 +73,7 @@ agent Monitor {
 service checks from cron {
 	// A target being down is a result to record, never a failed run.
 	on schedule("*/5 * * * *") () -> Effect[Result[(), String]] given Probe {
-		let _ <- targets().parTraverse((t) => {
+		let _ <- targets().parForEach((t) => {
 			let check <- Probe.check(t.url)
 			Monitor(t.name).add(check)
 		})
